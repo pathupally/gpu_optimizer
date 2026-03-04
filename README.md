@@ -1,3 +1,4 @@
+### WORK IN PROGRESS ###
 # Auto GPU Memory Optimizer
 
 A lightweight tool to prevent Out-Of-Memory (OOM) failures during transformer training by automatically tuning batch sizes and applying gradient checkpointing on-the-fly.
